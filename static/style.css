@@ -1,0 +1,4 @@
+body { font-family: Inter, system-ui, Arial, sans-serif; }
+.container { max-width: 1100px; }
+.table > tbody > tr > td { vertical-align: middle; }
+#formMsg { min-height: 22px; }
